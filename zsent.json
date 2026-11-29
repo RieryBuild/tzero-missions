@@ -1,0 +1,9 @@
+{
+  "description": "Sentinel network for cross-chain delivery on Zero \u2014 Zero Sentinel watches LayerZero packets in flight, flags stalled or failed deliveries, and gives omnichain apps a live health signal before they act. Testnet pilot.",
+  "image": "https://raw.githubusercontent.com/RieryBuild/tzero-missions/main/zsent.png",
+  "name": "Zero Sentinel",
+  "symbol": "ZSENT",
+  "telegram": "",
+  "website": "",
+  "x": ""
+}
