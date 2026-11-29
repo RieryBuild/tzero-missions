@@ -1,0 +1,9 @@
+{
+  "description": "Watchtower for cross-chain messages on Zero — Zero Watch tracks every LayerZero packet in flight, alerts apps when a delivery stalls, and proves finality with on-chain receipts. Testnet pilot.",
+  "image": "https://raw.githubusercontent.com/RieryBuild/tzero-missions/main/zwatch.png",
+  "name": "Zero Watch",
+  "symbol": "ZWATCH",
+  "telegram": "",
+  "website": "",
+  "x": ""
+}
