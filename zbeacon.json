@@ -1,0 +1,9 @@
+{
+  "description": "Beacon network for cross-chain finality on Zero — Zero Beacon broadcasts delivery proofs for LayerZero packets, so omnichain apps can verify a message landed before acting on it. Testnet pilot.",
+  "image": "https://raw.githubusercontent.com/RieryBuild/tzero-missions/main/zbeacon.png",
+  "name": "Zero Beacon",
+  "symbol": "ZBEACON",
+  "telegram": "",
+  "website": "",
+  "x": ""
+}
