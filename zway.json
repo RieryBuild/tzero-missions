@@ -1,0 +1,9 @@
+{
+  "description": "Waypoint checkpoints for cross-chain delivery on Zero — Zero Waypoint stamps verifiable milestones on LayerZero packets in flight, so omnichain apps can prove where a message is and catch it the moment it stalls. Testnet pilot.",
+  "image": "https://raw.githubusercontent.com/RieryBuild/tzero-missions/main/zway.png",
+  "name": "Zero Waypoint",
+  "symbol": "ZWPT",
+  "telegram": "",
+  "website": "",
+  "x": ""
+}
